@@ -1,5 +1,3 @@
-# CS 4225: Homework 6. March 2 at 9 AM#
-
 ## Objectives ##
 
 • Learn to avoid deadlocks
